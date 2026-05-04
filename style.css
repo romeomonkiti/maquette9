@@ -144,7 +144,7 @@ a:active {
 
 /* CONTAINER */
 .container {
-    max-width: 1300px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
 }
@@ -758,6 +758,11 @@ input, select {
     justify-content: space-between;
 }
 
+.left-part12 {
+    display: flex;
+    gap: 30px;
+}
+
 .first-part h2 {
     font-size: 40px;
     font-weight: 500px;
@@ -1114,4 +1119,163 @@ input, select {
     text-align: center;
     margin-top: 20px;
     color: #777;
+}
+
+
+.menu_toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+
+
+/* ===== TABLET ===== */
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    .header_content_left {
+        gap: 30px;
+    }
+
+    .header_menu {
+        gap: 20px;
+    }
+
+    .phone_num {
+        display: none;
+    }
+
+    /* HERO */
+    .hero_content {
+        gap: 40px;
+    }
+
+    .hero_text h1 {
+        font-size: 40px;
+    }
+
+    /* WHY */
+    .why_content {
+        gap: 40px;
+    }
+
+    .why_left {
+        transform: scale(0.9);
+    }
+
+    /* CATEGORIES */
+    .cat_list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cat_card {
+        width: 45%;
+    }
+}
+
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+    /* GLOBAL */
+    section {
+        padding: 50px 0;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    /* HEADER */
+    .menu_toggle {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .header_container {
+        position: relative;
+    }
+
+    .header_menu {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #8d8d8d;
+
+        /* flex-direction: column; */
+        padding: 20px;
+        gap: 20px;
+
+        display: none;
+        border-radius: 15px;
+    }
+
+    .header_menu.active {
+        display: flex;
+    }
+
+    .phone_img,
+    .add_p {
+        display: none;
+    }
+
+    /* HERO */
+    .hero_content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero_text h1 {
+        font-size: 28px;
+    }
+
+    .hero_text p {
+        font-size: 14px;
+    }
+
+    .hero_buttons {
+        justify-content: center;
+    }
+
+    /* WHY */
+    .why_content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .why_left {
+        margin: auto;
+        transform: scale(0.8);
+    }
+
+    .why_list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* CATEGORIES */
+    .cat_header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .cat_list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cat_card {
+        width: 100%;
+        max-width: 300px;
+    }
 }
